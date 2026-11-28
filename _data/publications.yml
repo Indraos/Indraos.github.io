@@ -27,7 +27,7 @@
 #                   in assets/css/main.css
 #   figure_caption  one sentence under the figure
 - title: "SimulacraBench"
-  organizers: "<b>A. Haupt</b>"
+  organizers: "<b>A. Haupt</b>, M. MacLennan, E. Brynjolfsson, S. Koyejo, A. Pentland, A.G. Abukhashaba, U. Ramli, R. Moreno Jiménez, R. Zahir, S. de Martino, D.A. Pinzón Hernández, M. Dugas, J.R. Enríquez, Y. Denisov-Blanch, S. Kazinnik, V. Bhatnagar"
   venue: "Conference on Neural Information Processing Systems, Sydney, 2026."
   date: 2026-12-01
   html: "https://simulacrabench.org/"
@@ -90,9 +90,10 @@
   tags: ["Preferences"]
 
 - title: "The Future of Authorship"
-  organizers: "<b>A. Haupt</b>, K. Neubert, E. Brynjolfsson"
+  organizers: "<b>A. Haupt</b>, K. Neubert, E. Brynjolfsson, D. Hook"
   venue: "Stanford Digital Economy Lab, Stanford, November 2026."
   date: 2026-11-16
+  html: "https://futureofauthorship.com/"
   type: "Event"
   resume: true
   tags: ["Work"]

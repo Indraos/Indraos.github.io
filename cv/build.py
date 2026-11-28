@@ -309,10 +309,17 @@ def econline(paper):
             rf"{{{with_coauthors(paper)}}}{{{venue}}}{{{url_tex(paper_url(paper))}}}")
 
 
+def bib_name(name):
+    """'R. Moreno Jiménez' -> 'Moreno Jiménez, R.', so that BibTeX keeps a
+    surname of several words whole; other names stay as they are."""
+    m = re.match(r"((?:\w\.)+)\s+(\S+\s.+)$", name)
+    return f"{m.group(2)}, {m.group(1)}" if m else name
+
+
 def bibtex(paper, key):
     people = paper.get("authors") or paper.get("organizers", "")
     authors = [a.strip() for a in plain(people).split(",") if a.strip()]
-    authors = ["others" if a == "et al." else a for a in authors]
+    authors = ["others" if a == "et al." else bib_name(a) for a in authors]
     fields = {"title": "{" + paper["title"] + "}", "author": " and ".join(authors),
               "year": str(paper["date"])[:4]}
     venue, note = split_venue(paper["venue"])
