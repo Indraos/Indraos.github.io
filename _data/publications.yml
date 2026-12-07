@@ -26,6 +26,14 @@
 #                   so that it follows the colour scheme; see the fg-* classes
 #                   in assets/css/main.css
 #   figure_caption  one sentence under the figure
+- title: "Economic Evaluations"
+  organizers: "<b>A. Haupt</b>, C. Ong, V. Chen, J.H. Shen, N. Thompson, R. Bommasani"
+  venue: "International Conference on Learning Representations, 2027."
+  date: 2027-04-01
+  type: "Event"
+  resume: true
+  tags: ["AI Evaluation", "Work"]
+
 - title: "SimulacraBench"
   organizers: "<b>A. Haupt</b>"
   venue: "Conference on Neural Information Processing Systems, Sydney, 2026."
