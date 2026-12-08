@@ -59,6 +59,7 @@ SHORT_VENUES = [  # resume one-liners use the names people say out loud
     ("Conference on Neural Information Processing Systems", "NeurIPS"),
     ("ICML Workshop on AI for Science", "ICML AI for Science Workshop"),
     ("International Conference on Machine Learning", "ICML"),
+    ("International Conference on Learning Representations", "ICLR"),
     ("ACM Conference on Fairness, Accountability, and Transparency", "ACM FAccT"),
     ("ACM Conference on Economics and Computation", "ACM EC"),
     ("ACM Conference on Recommender Systems", "ACM RecSys"),
