@@ -30,6 +30,7 @@
   organizers: "<b>A. Haupt</b>, C. Ong, V. Chen, J.H. Shen, N. Thompson, R. Bommasani"
   venue: "International Conference on Learning Representations, 2027."
   date: 2027-04-01
+  html: "https://economicevals.ai/"
   type: "Event"
   resume: true
   tags: ["AI Evaluation", "Work"]
