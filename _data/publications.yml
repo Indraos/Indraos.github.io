@@ -35,6 +35,14 @@
   resume: true
   tags: ["AI Evaluation", "Work"]
 
+- title: "General Preference Reinforcement Learning"
+  authors: "M. Umer, M.A. Mohsin, A. Bilal, A. Chaudhry, <b>A. Haupt</b>, E. Fox, J.M. Cioffi"
+  venue: "International Conference on Learning Representations, 2027."
+  date: 2027-04-01
+  pdf: "https://arxiv.org/abs/2605.18721"
+  type: "Published"
+  tags: ["Preferences"]
+
 - title: "SimulacraBench"
   organizers: "<b>A. Haupt</b>, M. MacLennan, E. Brynjolfsson, S. Koyejo, A. Pentland, A.G. Abukhashaba, U. Ramli, R. Moreno Jiménez, R. Zahir, S. de Martino, D.A. Pinzón Hernández, M. Dugas, J.R. Enríquez, Y. Denisov-Blanch, S. Kazinnik, V. Bhatnagar"
   venue: "Conference on Neural Information Processing Systems, Sydney, 2026."
@@ -232,14 +240,6 @@
   type: "Published"
   econ: true
   tags: ["AI Evaluation", "Aggregation"]
-
-- title: "General Preference Reinforcement Learning"
-  authors: "M. Umer, M.A. Mohsin, A. Bilal, A. Chaudhry, <b>A. Haupt</b>, S. Koyejo, E. Fox, J.M. Cioffi"
-  venue: "Preprint, 2026."
-  date: 2026-05-18
-  pdf: "https://arxiv.org/abs/2605.18721"
-  type: "Preprint"
-  tags: ["Preferences"]
 
 - title: "The Foreman"
   authors: "G. Bellini, P. Ranganathan, <b>A. Haupt</b>"
